@@ -1,2 +1,2 @@
 # meta-abstract-model
-元抽象架构
+元抽象模型
